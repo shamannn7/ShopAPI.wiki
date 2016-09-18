@@ -6,3 +6,4 @@ TODO to make production ready
 * clarify "nearest", currently its the closest to walk
 * make cucumber tests end to end
 * improve unit test coverage
+* install/deploy
