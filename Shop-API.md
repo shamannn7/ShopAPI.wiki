@@ -4,3 +4,4 @@ TODO to make production ready
 * think about load balancing and high availability
 * add login/password page and different user roles - Retail Manager and Customer
 * clarify "nearest", currently its the closest to walk
+* make cucumber tests end to end
