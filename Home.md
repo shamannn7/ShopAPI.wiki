@@ -1,1 +1,1 @@
-Welcome to the RetailManager wiki!
+Welcome to the Shop API wiki!
