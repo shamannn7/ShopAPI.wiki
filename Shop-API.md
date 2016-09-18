@@ -5,3 +5,4 @@ TODO to make production ready
 * add login/password page and different user roles - Retail Manager and Customer
 * clarify "nearest", currently its the closest to walk
 * make cucumber tests end to end
+* improve unit test coverage
